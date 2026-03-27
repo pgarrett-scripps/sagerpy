@@ -1,0 +1,111 @@
+{
+  "version": "0.14.6",
+  "database": {
+    "bucket_size": 8192,
+    "enzyme": {
+      "missed_cleavages": 2,
+      "min_len": 7,
+      "max_len": 50,
+      "cleave_at": "R",
+      "restrict": "P",
+      "c_terminal": true,
+      "semi_enzymatic": false
+    },
+    "fragment_min_mz": 150.0,
+    "fragment_max_mz": 2000.0,
+    "peptide_min_mass": 500.0,
+    "peptide_max_mass": 5000.0,
+    "ion_kinds": [
+      "b",
+      "y"
+    ],
+    "min_ion_index": 2,
+    "static_mods": {},
+    "variable_mods": {
+      "K": [
+        70.041916,
+        42.0106,
+        42.04695,
+        28.0313,
+        56.026215,
+        112.05244
+      ],
+      "M": [
+        15.9949
+      ],
+      "R": [
+        14.0157,
+        28.0313
+      ],
+      "Y": [
+        79.9663
+      ],
+      "S": [
+        79.9663
+      ],
+      "T": [
+        79.9663
+      ]
+    },
+    "max_variable_mods": 2,
+    "decoy_tag": "rev_",
+    "generate_decoys": true,
+    "fasta": "/home/patrick-garrett/Data/Natalie/Histones/fasta/human_and_contaminants_filtered_0_05_argc_irt.fasta"
+  },
+  "quant": {
+    "tmt": null,
+    "tmt_settings": {
+      "level": 3,
+      "sn": false
+    },
+    "lfq": true,
+    "lfq_settings": {
+      "peak_scoring": "Hybrid",
+      "integration": "Sum",
+      "spectral_angle": 0.7,
+      "ppm_tolerance": 5.0,
+      "combine_charge_states": true
+    }
+  },
+  "precursor_tol": {
+    "ppm": [
+      -10.0,
+      10.0
+    ]
+  },
+  "fragment_tol": {
+    "ppm": [
+      -20.0,
+      20.0
+    ]
+  },
+  "precursor_charge": [
+    2,
+    5
+  ],
+  "isotope_errors": [
+    -1,
+    2
+  ],
+  "deisotope": true,
+  "chimera": true,
+  "wide_window": true,
+  "min_peaks": 15,
+  "max_peaks": 150,
+  "max_fragment_charge": null,
+  "min_matched_peaks": 4,
+  "report_psms": 5,
+  "predict_rt": true,
+  "mzml_paths": [
+    "/home/patrick-garrett/Data/Natalie/Histones/extracted/mzml/argc/DIA/ArgC_DIA_01.mzML.gz",
+    "/home/patrick-garrett/Data/Natalie/Histones/extracted/mzml/argc/DIA/ArgC_DIA_02.mzML.gz",
+    "/home/patrick-garrett/Data/Natalie/Histones/extracted/mzml/argc/DIA/ArgC_DIA_03.mzML.gz",
+    "/home/patrick-garrett/Data/Natalie/Histones/extracted/mzml/argc/DIA/ArgC_DIA_04.mzML.gz"
+  ],
+  "output_paths": [
+    "/home/patrick-garrett/Data/Natalie/Histones/results/argc/results.sage.tsv",
+    "/home/patrick-garrett/Data/Natalie/Histones/results/argc/matched_fragments.sage.tsv",
+    "/home/patrick-garrett/Data/Natalie/Histones/results/argc/lfq.tsv",
+    "/home/patrick-garrett/Data/Natalie/Histones/results/argc/results.json"
+  ]
+}
