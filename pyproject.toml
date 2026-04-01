@@ -53,6 +53,6 @@ select = [
 
 
 
-[tool.uv.sources]
-spxtacular = { path = "../spxtacular", editable = true }
-peptacular = { path = "../peptacular", editable = true }
+# [tool.uv.sources]
+# spxtacular = { path = "../spxtacular", editable = true }
+# peptacular = { path = "../peptacular", editable = true }
