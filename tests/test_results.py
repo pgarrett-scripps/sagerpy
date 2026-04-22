@@ -60,3 +60,22 @@ def test_nonexistent_directory_results_path_raises() -> None:
 def test_tmp_directory_get_lfq_results_raises() -> None:
     with pytest.raises(FileNotFoundError):
         SageResults(Path("/tmp")).get_lfq_results()
+
+
+def test_context_manager_returns_sage_results(results_dir: Path) -> None:
+    with SageResults(results_dir) as results:
+        assert isinstance(results, SageResults)
+
+
+def test_get_lfq_df_returns_dataframe(results_dir: Path) -> None:
+    import polars as pl
+
+    df = SageResults(results_dir).get_lfq_df()
+    assert isinstance(df, pl.DataFrame)
+    assert len(df) > 0
+
+
+def test_lfq_path_resolves(results_dir: Path) -> None:
+    path = SageResults(results_dir).lfq_path
+    assert path is not None
+    assert path.exists()

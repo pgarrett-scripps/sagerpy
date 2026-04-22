@@ -7,7 +7,7 @@ from .mods import StaticMod, VariableMod, parse_static_mods, parse_variable_mods
 SAGE_MATCHED_FRAGMENT_FILE_PREFIX = "matched_fragments.sage"
 SAGE_RESULTS_PREFIX = "results.sage"
 SAGE_CONFIG = "results.json"
-SAGE_LFQ_PREFIX = "lfq.sage"
+SAGE_LFQ_PREFIX = "lfq"
 
 
 @dataclass(frozen=True, slots=True)

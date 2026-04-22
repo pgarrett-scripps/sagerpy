@@ -70,7 +70,13 @@ class SageResults:
     def config(self) -> SageConfig:
         return SageConfig.from_file(self.config_path)
 
-    def lfq_df(self) -> pl.DataFrame | None:
+    def __enter__(self) -> "SageResults":
+        return self
+
+    def __exit__(self, *_: object) -> None:
+        pass
+
+    def get_lfq_df(self) -> pl.DataFrame | None:
         if self.lfq_path is None:
             return None
         return _read_df(self.lfq_path)
