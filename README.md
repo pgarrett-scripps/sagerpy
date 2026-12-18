@@ -1,22 +1,21 @@
 # sagerpy
 
-[![PyPI](https://img.shields.io/pypi/v/sagerpy)](https://pypi.org/project/sagerpy/)
-[![Python](https://img.shields.io/pypi/pyversions/sagerpy)](https://pypi.org/project/sagerpy/)
-
 Python library for parsing and working with [Sage](https://github.com/lazear/sage) proteomics search engine results.
 
 sagerpy provides typed dataclasses for Sage output files (PSMs, LFQ, matched fragments, configuration) and utilities for peptide annotation, modification handling, and variable-mod isoform enumeration.
 
 ## Install
 
+sagerpy is not on PyPI yet. Install it from GitHub (requires Python 3.12+):
+
 ```bash
-pip install sagerpy
+pip install git+https://github.com/pgarrett-scripps/sagerpy
 ```
 
 Or with [uv](https://docs.astral.sh/uv/):
 
 ```bash
-uv add sagerpy
+uv add git+https://github.com/pgarrett-scripps/sagerpy
 ```
 
 ## Quick start
